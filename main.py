@@ -7,7 +7,7 @@ because it has never once produced the right document.
 The laugh is a performance-review phrase turned on the machine:
 total, perfect consistency, in failure. The count in the setup is the
 evidence, and the review language is the punchline; nothing in the
-line comments on the joke from outside it. The line is 152
+line comments on the joke from outside it. The line is 150
 characters, inside the gate's 199-character cap, one sentence.
 """
 
